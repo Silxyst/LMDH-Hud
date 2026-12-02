@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
+<title id="title">LMDH Hud — Endurance telemetry showcase</title>
+<desc id="desc">Animated showcase of an endurance racing telemetry display, with animated RPM lights, gear indicator, lap delta and ERS bar.</desc>
+<rect width="1280" height="560" rx="28" fill="#080f16"/>
+<g stroke="#17242d" stroke-width="1" opacity=".65">
+<path d="M0 70H1280M0 140H1280M0 210H1280M0 280H1280M0 350H1280M0 420H1280M0 490H1280"/>
+<path d="M70 0V560M140 0V560M210 0V560M280 0V560M350 0V560M420 0V560M490 0V560M560 0V560M630 0V560M700 0V560M770 0V560M840 0V560M910 0V560M980 0V560M1050 0V560M1120 0V560M1190 0V560"/>
+</g>
+<rect x="54" y="40" width="42" height="42" rx="11" fill="#63ddb8"/>
+<text x="75" y="69" fill="#071210" font-size="27" font-family="Arial,sans-serif" font-weight="800" text-anchor="middle">L</text>
+<text x="112" y="59" fill="#f0f6f7" font-size="20" font-family="Arial,sans-serif" font-weight="800" letter-spacing="1.2">LMDH HUD</text>
+<text x="112" y="78" fill="#8298a3" font-size="10" font-family="Arial,sans-serif" font-weight="700" letter-spacing="2">ENDURANCE DISPLAY</text>
+<rect x="1068" y="47" width="158" height="32" rx="16" fill="#142b2b" stroke="#285b50"/>
+<circle cx="1090" cy="63" r="5" fill="#63ddb8">
+  <animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+<text x="1106" y="67" fill="#a9d9ca" font-size="12" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1">LIVE TELEMETRY</text>
+<text x="55" y="139" fill="#f2f6f7" font-size="41" font-family="Arial,sans-serif" font-weight="800" letter-spacing="1.5">EVERY DETAIL.</text>
+<text x="55" y="184" fill="#63ddb8" font-size="41" font-family="Arial,sans-serif" font-weight="800" letter-spacing="1.5">EVERY LAP.</text>
+<text x="1225" y="169" text-anchor="end" fill="#8095a0" font-size="13" font-family="Arial,sans-serif" font-weight="700" letter-spacing="2">MADE FOR THE LONG RUN</text>
+<rect x="42" y="212" width="1196" height="300" rx="18" fill="#101a22" stroke="#2a3b45" stroke-width="2"/>
+<rect x="42" y="212" width="1196" height="4" rx="2" fill="#63ddb8"/>
+<text x="76" y="250" fill="#8499a4" font-size="12" font-family="Arial,sans-serif" font-weight="700" letter-spacing="2">RPM</text>
+<g>
+<rect x="76" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".35;1;1;.35" keyTimes="0;.2;.8;1" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="135" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".2;.35;1;.2" keyTimes="0;.25;.45;1" begin=".12s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="194" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".2;.35;1;.2" keyTimes="0;.3;.5;1" begin=".24s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="253" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".2;.35;1;.2" keyTimes="0;.35;.55;1" begin=".36s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="312" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".2;.35;1;.2" keyTimes="0;.4;.6;1" begin=".48s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="371" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".2;.35;1;.2" keyTimes="0;.45;.65;1" begin=".6s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="430" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".2;.35;1;.2" keyTimes="0;.5;.7;1" begin=".72s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="489" y="270" width="48" height="13" rx="4" fill="#63ddb8"><animate attributeName="opacity" values=".2;.35;1;.2" keyTimes="0;.55;.75;1" begin=".84s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="548" y="270" width="48" height="13" rx="4" fill="#dec65f"><animate attributeName="opacity" values=".18;.25;1;.18" keyTimes="0;.6;.8;1" begin=".96s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="607" y="270" width="48" height="13" rx="4" fill="#dec65f"><animate attributeName="opacity" values=".18;.25;1;.18" keyTimes="0;.65;.85;1" begin="1.08s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="666" y="270" width="48" height="13" rx="4" fill="#ef7777"><animate attributeName="opacity" values=".15;.22;1;.15" keyTimes="0;.7;.9;1" begin="1.2s" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="725" y="270" width="48" height="13" rx="4" fill="#ef7777"><animate attributeName="opacity" values=".15;.22;1;.15" keyTimes="0;.75;.95;1" begin="1.32s" dur="2.8s" repeatCount="indefinite"/></rect>
+</g>
+<text x="1200" y="281" text-anchor="end" fill="#eaf2f4" font-size="17" font-family="Arial,sans-serif" font-weight="800">8,450 RPM</text>
+<path d="M76 307H1204" stroke="#2b3b44"/>
+<text x="76" y="337" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">POSITION</text>
+<text x="76" y="373" fill="#f2f6f7" font-size="31" font-family="Arial,sans-serif" font-weight="800">P2 <tspan fill="#8196a0" font-size="16">/ 10</tspan></text>
+<text x="370" y="337" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">LAP</text>
+<text x="370" y="373" fill="#f2f6f7" font-size="31" font-family="Arial,sans-serif" font-weight="800">03 <tspan fill="#8196a0" font-size="16">/ 24</tspan></text>
+<text x="1200" y="337" text-anchor="end" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">BEST LAP</text>
+<text x="1200" y="373" text-anchor="end" fill="#f2f6f7" font-size="27" font-family="Arial,sans-serif" font-weight="800">1:34.210</text>
+<path d="M76 392H1204" stroke="#2b3b44"/>
+<path d="M452 408V477M828 408V477" stroke="#2b3b44"/>
+<text x="86" y="423" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">SPEED</text>
+<text x="86" y="469" fill="#f2f6f7" font-size="53" font-family="Arial,sans-serif" font-weight="800">248<tspan fill="#8ca0aa" font-size="17"> KM/H</tspan></text>
+<text x="640" y="423" text-anchor="middle" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">GEAR</text>
+<g fill="#63ddb8" font-family="Arial,sans-serif" font-size="65" font-weight="800" text-anchor="middle">
+<text x="640" y="477">4"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.05;.28;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="640" y="477">5"><animate attributeName="opacity" values="1;0;0;0" keyTimes="0;.28;.31;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="640" y="477">6"><animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.31;.58;1" dur="3.6s" repeatCount="indefinite"/></text>
+</g>
+<text x="866" y="423" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">LAP TIME</text>
+<text x="866" y="459" fill="#f2f6f7" font-size="31" font-family="Arial,sans-serif" font-weight="800">1:23.456</text>
+<g fill="#63ddb8" font-family="Arial,sans-serif" font-size="18" font-weight="800">
+<text x="866" y="484">-0.420"><animate attributeName="opacity" values="1;0;0;1" keyTimes="0;.46;.52;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="866" y="484">-0.182"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.46;.52;1" dur="3.6s" repeatCount="indefinite"/></text>
+</g>
+<text x="76" y="532" fill="#63ddb8" font-size="10" font-family="Arial,sans-serif" font-weight="800" letter-spacing="1.5">ERS</text>
+<rect x="111" y="524" width="690" height="7" rx="3.5" fill="#263740"/>
+<rect x="111" y="524" width="520" height="7" rx="3.5" fill="#63ddb8">
+<animate attributeName="width" values="470;570;520;470" dur="3.6s" repeatCount="indefinite"/>
+</rect>
+<circle cx="631" cy="527.5" r="6" fill="#eafff7">
+<animate attributeName="cx" values="581;681;631;581" dur="3.6s" repeatCount="indefinite"/>
+</circle>
+<text x="1200" y="533" text-anchor="end" fill="#8197a1" font-size="10" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">BUILT FOR THE LONG RUN</text>
+</svg>
