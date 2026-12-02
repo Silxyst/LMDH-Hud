@@ -18,7 +18,7 @@
 <text x="55" y="139" fill="#f2f6f7" font-size="41" font-family="Arial,sans-serif" font-weight="800" letter-spacing="1.5">EVERY DETAIL.</text>
 <text x="55" y="184" fill="#63ddb8" font-size="41" font-family="Arial,sans-serif" font-weight="800" letter-spacing="1.5">EVERY LAP.</text>
 <text x="1225" y="169" text-anchor="end" fill="#8095a0" font-size="13" font-family="Arial,sans-serif" font-weight="700" letter-spacing="2">MADE FOR THE LONG RUN</text>
-<rect x="42" y="212" width="1196" height="300" rx="18" fill="#101a22" stroke="#2a3b45" stroke-width="2"/>
+<rect x="42" y="212" width="1196" height="336" rx="18" fill="#101a22" stroke="#2a3b45" stroke-width="2"/>
 <rect x="42" y="212" width="1196" height="4" rx="2" fill="#63ddb8"/>
 <text x="76" y="250" fill="#8499a4" font-size="12" font-family="Arial,sans-serif" font-weight="700" letter-spacing="2">RPM</text>
 <g>
@@ -49,15 +49,15 @@
 <text x="86" y="469" fill="#f2f6f7" font-size="53" font-family="Arial,sans-serif" font-weight="800">248<tspan fill="#8ca0aa" font-size="17"> KM/H</tspan></text>
 <text x="640" y="423" text-anchor="middle" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">GEAR</text>
 <g fill="#63ddb8" font-family="Arial,sans-serif" font-size="65" font-weight="800" text-anchor="middle">
-<text x="640" y="477">4"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.05;.28;1" dur="3.6s" repeatCount="indefinite"/></text>
-<text x="640" y="477">5"><animate attributeName="opacity" values="1;0;0;0" keyTimes="0;.28;.31;1" dur="3.6s" repeatCount="indefinite"/></text>
-<text x="640" y="477">6"><animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.31;.58;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="640" y="477">4<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.05;.28;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="640" y="477">5<animate attributeName="opacity" values="1;0;0;0" keyTimes="0;.28;.31;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="640" y="477">6<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.31;.58;1" dur="3.6s" repeatCount="indefinite"/></text>
 </g>
 <text x="866" y="423" fill="#7f949f" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">LAP TIME</text>
 <text x="866" y="459" fill="#f2f6f7" font-size="31" font-family="Arial,sans-serif" font-weight="800">1:23.456</text>
 <g fill="#63ddb8" font-family="Arial,sans-serif" font-size="18" font-weight="800">
-<text x="866" y="484">-0.420"><animate attributeName="opacity" values="1;0;0;1" keyTimes="0;.46;.52;1" dur="3.6s" repeatCount="indefinite"/></text>
-<text x="866" y="484">-0.182"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.46;.52;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="866" y="484">-0.420<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;.46;.52;1" dur="3.6s" repeatCount="indefinite"/></text>
+<text x="866" y="484">-0.182<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.46;.52;1" dur="3.6s" repeatCount="indefinite"/></text>
 </g>
 <text x="76" y="532" fill="#63ddb8" font-size="10" font-family="Arial,sans-serif" font-weight="800" letter-spacing="1.5">ERS</text>
 <rect x="111" y="524" width="690" height="7" rx="3.5" fill="#263740"/>
