@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">LMDH Hud settings preview</title>
+  <desc id="desc">Illustrative vector mockup of the LMDH Hud settings window with theme options and intro styles.</desc>
+  <rect width="1280" height="720" rx="24" fill="#090d12"/>
+  <rect x="34" y="28" width="1212" height="664" rx="18" fill="#11171e" stroke="#293640" stroke-width="1.5"/>
+  <rect x="52" y="46" width="250" height="628" rx="14" fill="#171f28"/>
+  <rect x="74" y="70" width="42" height="42" rx="11" fill="#63d9b4"/>
+  <text x="95" y="99" text-anchor="middle" fill="#0b1514" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="800">L</text>
+  <text x="132" y="88" fill="#f0f4f6" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">LMDH Hud</text>
+  <text x="132" y="107" fill="#83939e" font-family="Inter,Arial,sans-serif" font-size="12">Settings</text>
+  <text x="78" y="158" fill="#637480" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">LMDH HUD</text>
+  <rect x="68" y="175" width="218" height="42" rx="8" fill="#203c38"/>
+  <rect x="68" y="185" width="3" height="22" rx="1.5" fill="#63d9b4"/>
+  <text x="88" y="201" fill="#edf6f3" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">THEME</text>
+  <text x="88" y="250" fill="#9aa9b3" font-family="Inter,Arial,sans-serif" font-size="14">GENERAL</text>
+  <text x="88" y="294" fill="#9aa9b3" font-family="Inter,Arial,sans-serif" font-size="14">ELEMENTS</text>
+  <text x="78" y="638" fill="#667783" font-family="Inter,Arial,sans-serif" font-size="11">VERSION 1.0.0</text>
+  <text x="346" y="92" fill="#f0f4f6" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700">Theme &amp; appearance</text>
+  <text x="346" y="119" fill="#85949f" font-family="Inter,Arial,sans-serif" font-size="13">Make the display fit your cockpit and personal style.</text>
+  <rect x="340" y="145" width="872" height="230" rx="14" fill="#171f28" stroke="#2a3741"/>
+  <text x="372" y="181" fill="#82939e" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">ACCENT COLOR</text>
+  <g>
+    <circle cx="402" cy="224" r="15" fill="#60d6a0"/><circle cx="402" cy="224" r="21" fill="none" stroke="#e4f1ec" stroke-width="2"/>
+    <circle cx="472" cy="224" r="15" fill="#5cafff"/><circle cx="542" cy="224" r="15" fill="#ffa52d"/>
+    <circle cx="612" cy="224" r="15" fill="#ff6eaa"/><circle cx="682" cy="224" r="15" fill="#a082ff"/>
+    <circle cx="752" cy="224" r="15" fill="#bee646"/>
+  </g>
+  <text x="372" y="270" fill="#dce5ea" font-family="Inter,Arial,sans-serif" font-size="12">Mint</text>
+  <text x="442" y="270" fill="#95a5af" font-family="Inter,Arial,sans-serif" font-size="12">Sky</text>
+  <text x="512" y="270" fill="#95a5af" font-family="Inter,Arial,sans-serif" font-size="12">Amber</text>
+  <text x="582" y="270" fill="#95a5af" font-family="Inter,Arial,sans-serif" font-size="12">Rose</text>
+  <text x="652" y="270" fill="#95a5af" font-family="Inter,Arial,sans-serif" font-size="12">Violet</text>
+  <text x="722" y="270" fill="#95a5af" font-family="Inter,Arial,sans-serif" font-size="12">Lime</text>
+  <text x="372" y="313" fill="#82939e" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">PANEL STYLE</text>
+  <g font-family="Inter,Arial,sans-serif" font-size="11" text-anchor="middle">
+    <rect x="372" y="326" width="92" height="28" rx="6" fill="#151820" stroke="#63d9b4" stroke-width="1.5"/><text x="418" y="345" fill="#e7eef2">Midnight</text>
+    <rect x="476" y="326" width="92" height="28" rx="6" fill="#000000" stroke="#303c46"/><text x="522" y="345" fill="#e7eef2">AMOLED</text>
+    <rect x="580" y="326" width="92" height="28" rx="6" fill="#303034" stroke="#303c46"/><text x="626" y="345" fill="#e7eef2">Graphite</text>
+    <rect x="684" y="326" width="92" height="28" rx="6" fill="#59595c" stroke="#303c46"/><text x="730" y="345" fill="#f3f5f6">Slate</text>
+    <rect x="788" y="326" width="92" height="28" rx="6" fill="#341a22" stroke="#303c46"/><text x="834" y="345" fill="#e7eef2">Wine</text>
+    <rect x="892" y="326" width="92" height="28" rx="6" fill="#182a22" stroke="#303c46"/><text x="938" y="345" fill="#e7eef2">Forest</text>
+    <rect x="996" y="326" width="92" height="28" rx="6" fill="#53535a" opacity=".7" stroke="#303c46"/><text x="1042" y="345" fill="#e7eef2">Glass</text>
+  </g>
+  <rect x="340" y="394" width="872" height="262" rx="14" fill="#171f28" stroke="#2a3741"/>
+  <text x="372" y="430" fill="#82939e" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">DRIVE INTRO STYLE</text>
+  <g>
+    <rect x="372" y="450" width="250" height="124" rx="10" fill="#241b28" stroke="#54344e"/>
+    <text x="397" y="486" fill="#f3eaf4" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">NETFLIX</text>
+    <text x="397" y="513" fill="#c69abf" font-family="Inter,Arial,sans-serif" font-size="12">Ribbon build · light burst</text>
+    <rect x="648" y="450" width="250" height="124" rx="10" fill="#0d2142" stroke="#2d4e83"/>
+    <text x="673" y="486" fill="#e2edff" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">PLAYSTATION</text>
+    <text x="673" y="513" fill="#93b8f2" font-family="Inter,Arial,sans-serif" font-size="12">Blue pillars · prism · bloom</text>
+    <rect x="924" y="450" width="250" height="124" rx="10" fill="#262115" stroke="#6b562a"/>
+    <text x="949" y="486" fill="#fff3d2" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">UNIVERSAL</text>
+    <text x="949" y="513" fill="#cfb980" font-family="Inter,Arial,sans-serif" font-size="12">Starfield · globe · gold banner</text>
+  </g>
+  <text x="372" y="615" fill="#82939e" font-family="Inter,Arial,sans-serif" font-size="12">Intro duration</text>
+  <rect x="490" y="608" width="360" height="6" rx="3" fill="#34414a"/>
+  <rect x="490" y="608" width="190" height="6" rx="3" fill="#63d9b4"/>
+  <circle cx="680" cy="611" r="8" fill="#e8f5ef"/>
+  <text x="870" y="615" fill="#dce5ea" font-family="Inter,Arial,sans-serif" font-size="12">1.6s</text>
+  <rect x="1040" y="592" width="132" height="38" rx="8" fill="#63d9b4"/>
+  <text x="1106" y="616" text-anchor="middle" fill="#0b1514" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PREVIEW INTRO</text>
+</svg>
